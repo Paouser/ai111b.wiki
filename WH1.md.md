@@ -1,3 +1,5 @@
+```
+
 import matplotlib.pyplot as plt
 import numpy as np
 import random as rd 
@@ -59,3 +61,5 @@ plt.plot(x, y, 'ro', label='Original data')
 plt.plot(x, y_predicted, label='Fitted line')
 plt.legend()
 plt.show()
+
+```

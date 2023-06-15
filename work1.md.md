@@ -49,6 +49,7 @@ else:
 ```
 
 <h2>以下是如何申請Google Translate API金鑰</h2>
+
 ```
 前往Google Cloud平台的網站：[https://cloud.google.com/](https://cloud.google.com/%E3%80%82)
 
